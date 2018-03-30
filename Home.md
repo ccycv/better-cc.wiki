@@ -1,1 +1,0 @@
-`[img]https://i.imgur.com/KMIfvbd.jpg[/img]`
