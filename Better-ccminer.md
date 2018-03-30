@@ -2,6 +2,8 @@
 
 ![Better-ccminer](https://i.imgur.com/KMIfvbd.jpg)
 
+[https://github.com/ccycv/better-cc/blob/master/Better-ccminer-1.0.exe](Download Better-ccminer-1.0)
+
 - Auto-start
 
 - Start Software With Windows
