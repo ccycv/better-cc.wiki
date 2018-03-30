@@ -2,7 +2,7 @@
 
 ![Better-ccminer](https://i.imgur.com/KMIfvbd.jpg)
 
-[https://github.com/ccycv/better-cc/blob/master/Better-ccminer-1.0.exe](Download Better-ccminer-1.0)
+## # Download Better-ccminer : https://github.com/ccycv/better-cc/blob/master/Better-ccminer-1.0.exe
 
 - Auto-start
 
